@@ -1,0 +1,48 @@
+<!--@ {"title":"Demostración del asistente","description":"Prueba una simulación interactiva del asistente virtual de agendamiento de APITECH para WhatsApp: agenda, reprograma o consulta información de un consultorio de ejemplo.","nav":"demo","scripts":["js/demo.js"]} -->
+<section class="hero page-hero" aria-labelledby="page-title">
+  <div class="container">
+    <p class="eyebrow">Demostración</p>
+    <h1 id="page-title">Conversa con el <span class="grad-text">asistente virtual</span></h1>
+    <p class="lead">Simulación interactiva del flujo de agendamiento de un consultorio de ejemplo. Elige una opción o escribe un mensaje.</p>
+  </div>
+</section>
+
+<section class="section" aria-label="Simulador del asistente">
+  <div class="container demo-wrap">
+    <div class="phone demo-phone">
+      <div class="phone-screen">
+        <div class="chat-head">
+          <img src="assets/logo-mark.svg" alt="" width="36" height="36">
+          <div><strong>Sofía · Consultorio Demo</strong><small data-demo-status>en línea</small></div>
+        </div>
+        <div class="chat-body" data-demo-log role="log" aria-live="polite" aria-label="Conversación de demostración"></div>
+        <div class="quick-replies" data-demo-replies aria-label="Respuestas rápidas"></div>
+        <form class="chat-input" data-demo-form autocomplete="off">
+          <label class="sr-only" for="demo-input">Escribe un mensaje</label>
+          <input id="demo-input" type="text" maxlength="200" placeholder="Escribe un mensaje…">
+          <button type="submit" aria-label="Enviar"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-send"></use></svg></button>
+        </form>
+      </div>
+    </div>
+
+    <div>
+      <div class="notice" data-reveal>
+        <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-eye"></use></svg>
+        <p><strong>Es una simulación.</strong> Esta demostración funciona por completo en tu navegador con respuestas de ejemplo: no se conecta a WhatsApp, a Google Calendar ni a servicios de inteligencia artificial, y no envía ni guarda lo que escribes. Los horarios son ficticios.</p>
+      </div>
+      <h2 class="demo-title" data-reveal>Qué puedes probar</h2>
+      <ul class="check-list" data-reveal>
+        <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-check"></use></svg><span><strong>Agendar una cita:</strong> elige día y hora y recibe la confirmación.</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-check"></use></svg><span><strong>Reprogramar o cancelar</strong> la cita que acabas de crear.</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-check"></use></svg><span><strong>Preguntar</strong> por la ubicación, los pagos o los servicios del consultorio.</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-check"></use></svg><span><strong>Simular una nota de voz</strong> y ver cómo se transcribe.</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-check"></use></svg><span><strong>Pedir un asesor</strong> para pasar la conversación a una persona.</span></li>
+      </ul>
+      <p data-reveal>En la versión real, el asistente usa modelos de inteligencia artificial para entender mensajes libres y notas de voz, y trabaja con la disponibilidad real de tu calendario.</p>
+      <div class="btn-row" data-reveal>
+        <a class="btn btn-primary" href="{{href:wa|Hola, quiero una demostración del asistente de agendamiento de APITECH}}">Solicitar una demo real</a>
+        <a class="btn btn-outline" href="agendamiento.html">Ver funcionalidades</a>
+      </div>
+    </div>
+  </div>
+</section>

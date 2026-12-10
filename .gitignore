@@ -1,0 +1,10 @@
+dist/
+node_modules/
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+service-account*.json
+.DS_Store
+Thumbs.db

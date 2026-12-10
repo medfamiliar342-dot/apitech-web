@@ -1,0 +1,36 @@
+{
+  "_comment": "Datos públicos del sitio. Los campos vacíos se muestran en la web como [COMPLETAR: ...]. NUNCA pongas aquí tokens, App Secret ni credenciales: este archivo es público.",
+  "siteUrl": "https://medfamiliar342-dot.github.io/apitech-web/",
+  "siteName": "APITECH",
+  "locale": "es_CO",
+  "showDraftNotices": true,
+  "legal": {
+    "responsible": "",
+    "idType": "",
+    "idNumber": "",
+    "address": "",
+    "city": "",
+    "email": "",
+    "phone": "",
+    "effectiveDate": "",
+    "jurisdictionCity": "",
+    "retentionConversations": "",
+    "retentionAppointments": "",
+    "retentionContacts": "",
+    "thirdPartyCosts": ""
+  },
+  "contact": {
+    "email": "",
+    "whatsapp": "",
+    "whatsappDisplay": "",
+    "hours": ""
+  },
+  "meta": {
+    "_comment": "Embedded Signup: App ID y Configuration ID son valores PÚBLICOS. El App Secret y el intercambio del código van SOLO en el backend.",
+    "embeddedSignupEnabled": false,
+    "appId": "",
+    "configId": "",
+    "graphApiVersion": "v25.0",
+    "signupBackendUrl": ""
+  }
+}

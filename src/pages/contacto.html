@@ -1,0 +1,68 @@
+<!--@ {"title":"Contacto","description":"Contacta a APITECH para implementar asistentes virtuales con IA, agendamiento inteligente por WhatsApp o desarrollo de software a la medida.","nav":"contacto","scripts":["js/site-config.js","js/contact.js"]} -->
+<section class="hero page-hero" aria-labelledby="page-title">
+  <div class="container">
+    <p class="eyebrow">Contacto</p>
+    <h1 id="page-title">Conversemos sobre <span class="grad-text">tu proyecto</span></h1>
+    <p class="lead">Escríbenos por WhatsApp o por correo electrónico. Te responderemos lo antes posible.</p>
+  </div>
+</section>
+
+<section class="section" aria-label="Formas de contacto">
+  <div class="container split">
+    <div data-reveal>
+      <h2>Datos de contacto</h2>
+      <ul class="contact-list">
+        <li><span class="icon-badge"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-chat"></use></svg></span><div><strong>WhatsApp</strong><a href="{{href:wa|Hola, quiero información sobre los servicios de APITECH}}">{{f:contact.whatsappDisplay|Número de WhatsApp}}</a></div></li>
+        <li><span class="icon-badge"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-mail"></use></svg></span><div><strong>Correo electrónico</strong><a href="{{href:mail|Información sobre servicios APITECH}}">{{f:contact.email|Correo de contacto}}</a></div></li>
+        <li><span class="icon-badge"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-pin"></use></svg></span><div><strong>Ubicación</strong>{{f:legal.city|Ciudad}}, Colombia</div></li>
+        <li><span class="icon-badge"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-clock"></use></svg></span><div><strong>Horario de atención</strong>{{f:contact.hours|Horario de atención}}</div></li>
+      </ul>
+      <div class="notice" data-reveal>
+        <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-shield"></use></svg>
+        <p>Para solicitudes sobre tus datos personales (consulta, corrección o eliminación), sigue las <a href="eliminacion-datos.html">instrucciones de eliminación de datos</a> o revisa la <a href="privacidad.html">política de privacidad</a>.</p>
+      </div>
+    </div>
+
+    <div class="card" data-reveal data-reveal-delay="1">
+      <h2>Escríbenos</h2>
+      <p>Este formulario no guarda información en ningún servidor: prepara tu mensaje y lo abre en tu aplicación de correo o en WhatsApp para que tú decidas si lo envías.</p>
+      <form class="form" data-contact-form novalidate>
+        <div class="form-row">
+          <div class="field">
+            <label for="c-name">Nombre</label>
+            <input id="c-name" name="name" type="text" autocomplete="name" required maxlength="80">
+          </div>
+          <div class="field">
+            <label for="c-company">Empresa (opcional)</label>
+            <input id="c-company" name="company" type="text" autocomplete="organization" maxlength="80">
+          </div>
+        </div>
+        <div class="field">
+          <label for="c-interest">Me interesa</label>
+          <select id="c-interest" name="interest">
+            <option>Agendamiento inteligente por WhatsApp</option>
+            <option>Asistente virtual con IA</option>
+            <option>Automatización de procesos</option>
+            <option>Desarrollo de software a la medida</option>
+            <option>Integraciones con bases de datos o servicios externos</option>
+            <option>Otro</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="c-message">Mensaje</label>
+          <textarea id="c-message" name="message" required maxlength="1500"></textarea>
+          <p class="hint">No incluyas datos de salud ni información sensible en este mensaje.</p>
+        </div>
+        <label class="consent">
+          <input type="checkbox" name="consent" required>
+          <span>Autorizo el tratamiento de mis datos para responder esta solicitud, de acuerdo con la <a href="privacidad.html">política de privacidad</a>.</span>
+        </label>
+        <div class="btn-row">
+          <button class="btn btn-primary" type="submit" data-channel="whatsapp"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-chat"></use></svg>Enviar por WhatsApp</button>
+          <button class="btn btn-outline" type="submit" data-channel="email"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-mail"></use></svg>Enviar por correo</button>
+        </div>
+        <p class="form-status" data-form-status role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>

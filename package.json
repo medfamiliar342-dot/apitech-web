@@ -1,0 +1,16 @@
+{
+  "name": "apitech-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sitio web empresarial de APITECH (estático, GitHub Pages).",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node build.mjs && node tests/check.mjs",
+    "serve": "node build.mjs && python -m http.server 8080 --directory dist",
+    "images": "python scripts/make-images.py"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
