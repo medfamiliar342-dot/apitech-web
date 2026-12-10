@@ -3,27 +3,27 @@
   "siteUrl": "https://medfamiliar342-dot.github.io/apitech-web/",
   "siteName": "APITECH",
   "locale": "es_CO",
-  "showDraftNotices": true,
+  "showDraftNotices": false,
   "legal": {
-    "responsible": "",
-    "idType": "",
-    "idNumber": "",
+    "responsible": "David Manuel Fonseca Valderrama",
+    "idType": "C.C.",
+    "idNumber": "1052408743",
     "address": "",
-    "city": "",
+    "city": "Duitama, Boyacá",
     "email": "",
     "phone": "",
-    "effectiveDate": "",
-    "jurisdictionCity": "",
-    "retentionConversations": "",
-    "retentionAppointments": "",
-    "retentionContacts": "",
-    "thirdPartyCosts": ""
+    "effectiveDate": "10 de diciembre de 2026",
+    "jurisdictionCity": "Duitama, Boyacá",
+    "retentionConversations": "mientras sean necesarias para atender la solicitud y como máximo doce (12) meses después de la última interacción, salvo que el titular pida antes su supresión",
+    "retentionAppointments": "durante la vigencia del servicio con la empresa cliente y como máximo doce (12) meses después de la fecha de la última cita, salvo instrucción distinta del cliente o solicitud de supresión del titular",
+    "retentionContacts": "hasta veinticuatro (24) meses después del último contacto, salvo que el titular solicite antes su supresión",
+    "thirdPartyCosts": "el cliente"
   },
   "contact": {
     "email": "",
     "whatsapp": "",
     "whatsappDisplay": "",
-    "hours": ""
+    "hours": "Lunes a viernes, 8:00 a. m. a 6:00 p. m. (hora de Colombia)"
   },
   "meta": {
     "_comment": "Embedded Signup: App ID y Configuration ID son valores PÚBLICOS. El App Secret y el intercambio del código van SOLO en el backend.",
